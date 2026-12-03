@@ -38,7 +38,17 @@ A free API key from OpenWeatherMap is required. Put the key in `src/config.js` b
 
 ## Screenshots
 
-Screenshots of the app output are in the `screenshots` folder and in the submission document on D2L.
+Toronto (default city on load):
+
+![Toronto weather](screenshots/toronto.png)
+
+Istanbul (city search):
+
+![Istanbul weather](screenshots/istanbul.png)
+
+API response:
+
+![API response](screenshots/api-response.png)
 
 ## Notes
 
